@@ -1,0 +1,46 @@
+:root {
+  --bg: #f8fbff;
+  --card: #ffffff;
+  --ink: #12263a;
+  --accent: #2e6fd8;
+  --ok: #2e8b57;
+  --warn: #e67e22;
+  --bad: #d64545;
+}
+body { font-family: Arial, sans-serif; margin: 0; background: var(--bg); color: var(--ink); }
+body.font-large { font-size: 1.1rem; }
+body.font-xl { font-size: 1.25rem; }
+header { background: #e8f1ff; padding: 14px 18px; position: sticky; top: 0; z-index: 5; }
+h1 { margin: 0 0 6px; }
+header p { margin: 0 0 8px; }
+.toolbar { display:flex; gap:8px; align-items:center; }
+.tabs { display:flex; flex-wrap: wrap; gap:8px; padding:10px 16px; background:#fff; border-bottom:1px solid #d6e2f2; position: sticky; top: 108px; z-index: 4; }
+.tab-btn { border:1px solid #9db6db; background:#f2f8ff; padding:8px 12px; border-radius:8px; cursor:pointer; }
+.tab-btn.active { background:var(--accent); color:#fff; border-color:var(--accent); }
+main { padding: 16px; }
+.hidden { display:none; }
+.card, .concept-card { background: var(--card); border-radius: 10px; box-shadow: 0 1px 4px rgba(0,0,0,.1); padding: 14px; margin: 12px 0; }
+.grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap:12px; }
+.status-Strong { color: var(--ok); font-weight:700; }
+.status-OK { color: var(--warn); font-weight:700; }
+.status-Needs\ Practice { color: var(--bad); font-weight:700; }
+button { background: var(--accent); color:#fff; border:none; border-radius:8px; padding:8px 12px; cursor:pointer; margin:4px 4px 4px 0; }
+button.secondary { background:#5f6f82; }
+button.warn { background:#d35400; }
+small { color:#4f6175; }
+ul { padding-left: 20px; }
+.question { border-top:1px dashed #dbe5f3; padding:8px 0; }
+.answer { display:none; color:#0a4b2b; font-weight:600; }
+.show-answers .answer { display:block; }
+.tag { padding:3px 8px; border-radius:999px; background:#edf4ff; border:1px solid #bfd4f4; font-size: .85em; }
+.heavy { border-left: 5px solid #c0392b; }
+.light { border-left: 5px solid #27ae60; }
+.table { width:100%; border-collapse: collapse; }
+.table th, .table td { border:1px solid #d0dceb; padding:6px; text-align:left; }
+.print-only { display:none; }
+@media print {
+  nav, header, .no-print { display:none !important; }
+  .print-only { display:block; }
+  body { background:white; }
+  .card,.concept-card { box-shadow:none; border:1px solid #ddd; }
+}

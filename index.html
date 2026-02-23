@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grade 1 Final Exam Coach - Kartikeya</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Grade 1 Final Exam Coach</h1>
+    <p>Kartikeya • Cambridge International School, Whitefield • AY 2025–26</p>
+    <div class="toolbar">
+      <label for="fontSizeSelect">Font:</label>
+      <select id="fontSizeSelect">
+        <option value="normal">Normal</option>
+        <option value="large">Large</option>
+        <option value="xl">XL</option>
+      </select>
+    </div>
+  </header>
+
+  <nav id="tabs" class="tabs"></nav>
+
+  <main>
+    <section id="today" class="tab-panel"></section>
+    <section id="datePlan" class="tab-panel hidden"></section>
+    <section id="subjects" class="tab-panel hidden"></section>
+    <section id="examPlan" class="tab-panel hidden"></section>
+    <section id="progress" class="tab-panel hidden"></section>
+    <section id="printCenter" class="tab-panel hidden"></section>
+  </main>
+
+  <template id="conceptTemplate">
+    <article class="concept-card">
+      <h3 class="concept-title"></h3>
+      <div class="concept-sections"></div>
+    </article>
+  </template>
+
+  <script src="app.js"></script>
+</body>
+</html>
